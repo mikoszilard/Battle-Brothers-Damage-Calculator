@@ -1,0 +1,26 @@
+{
+  "Mind": {
+    "value": 65
+  },
+  "Maxd": {
+    "value": 85
+  },
+  "Headchance": {
+    "value": 25
+  },
+  "Ignore": {
+    "value": 25
+  },
+  "ArmorMod": {
+    "value": 110
+  },
+  "CleaverMastery": {
+    "value": 1
+  },
+  "CripplingStrikes": {
+    "value": 1
+  },
+  "Executioner": {
+    "value": 1
+  }
+}

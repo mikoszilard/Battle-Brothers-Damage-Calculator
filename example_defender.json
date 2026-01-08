@@ -1,0 +1,52 @@
+{
+  "Defender Stats": {
+    "Def_HP": {
+      "value": 100,
+      "comment": "Example HP"
+    },
+    "Def_Helmet": {
+      "value": 120,
+      "comment": ""
+    },
+    "Def_Armor": {
+      "value": 95,
+      "comment": ""
+    },
+    "Fatigue": {
+      "value": -15,
+      "comment": "Fatigue value only effects Nimble."
+    },
+    "Def_Resolve": {
+      "value": 55,
+      "comment": "Used only if morale drop data returns are enabled."
+    }
+  },
+  "DEFENDER FLAGS": {
+    "__AvailableFlags": {
+      "value": "",
+      "comment": "NineLives, Resilient, SteelBrow, Nimble, Forge, Indomitable, Wolf_Hyena, LindwurmCloak, AdFurPad, Boneplate, HornPlate, UnholdFurCloak, SerpentSkin, Ironjaw, GloriousEndurance, IjirokHeal10, IjirokHeal20, Ijirok1TurnHeal, Ijirok2TurnHeal"
+    },
+    "Nimble": {
+      "value": 1,
+      "comment": "Example: Enabled"
+    },
+    "SteelBrow": {
+      "value": 1,
+      "comment": "Example: Enabled"
+    }
+  },
+  "RACE FLAGS (DEFENDER)": {
+    "__AvailableFlags": {
+      "value": "",
+      "comment": "Undead, Savant, SkeletonVsPierce, SkeletonVsJavelin, SkeletonVsArrow, PossessedUndead, FallenBetrayerD"
+    }
+  },
+  "Defender Preset": {
+    "PresetFile": {
+      "value": "",
+      "comment": "Path to defender preset file (e.g., 'defender_presets/DPreNimbleBro.json')"
+    }
+  }
+}
+
+

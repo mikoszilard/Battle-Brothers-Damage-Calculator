@@ -1,0 +1,29 @@
+{
+  "Mind": {
+    "value": 90
+  },
+  "Maxd": {
+    "value": 120
+  },
+  "Headchance": {
+    "value": 25
+  },
+  "Ignore": {
+    "value": 40
+  },
+  "ArmorMod": {
+    "value": 160
+  },
+  "SplitMan": {
+    "value": 1
+  },
+  "Fearsome": {
+    "value": 1
+  },
+  "Atk_Resolve": {
+    "value": 90
+  },
+  "Warlord": {
+    "value": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Mind": {
+    "value": 55
+  },
+  "Maxd": {
+    "value": 80
+  },
+  "Headchance": {
+    "value": 25
+  },
+  "Ignore": {
+    "value": 25
+  },
+  "ArmorMod": {
+    "value": 105
+  },
+  "Fearsome": {
+    "value": 1
+  },
+  "Atk_Resolve": {
+    "value": 130
+  }
+}

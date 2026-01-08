@@ -1,0 +1,26 @@
+{
+  "Mind": {
+    "value": 70
+  },
+  "Maxd": {
+    "value": 95
+  },
+  "Ignore": {
+    "value": 30
+  },
+  "ArmorMod": {
+    "value": 110
+  },
+  "action_points": {
+    "value": 6
+  },
+  "fatigue_cost": {
+    "value": 15
+  },
+  "mastery_fatigue_cost": {
+    "value": 12
+  },
+  "Headchance": {
+    "value": 5
+  }
+}

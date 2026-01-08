@@ -1,0 +1,17 @@
+{
+  "Def_HP": {
+    "value": 130
+  },
+  "Def_Helmet": {
+    "value": 140
+  },
+  "Def_Armor": {
+    "value": 115
+  },
+  "Forge": {
+    "value": 1
+  },
+  "Undead": {
+    "value": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "Mind": {
+    "value": 40
+  },
+  "Maxd": {
+    "value": 70
+  },
+  "Headchance": {
+    "value": 25
+  },
+  "Ignore": {
+    "value": 25
+  },
+  "ArmorMod": {
+    "value": 110
+  },
+  "CleaverMastery": {
+    "value": 1
+  },
+  "Warrior": {
+    "value": 1
+  }
+}

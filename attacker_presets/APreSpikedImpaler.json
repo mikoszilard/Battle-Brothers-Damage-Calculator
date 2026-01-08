@@ -1,0 +1,23 @@
+{
+  "Mind": {
+    "value": 50
+  },
+  "Maxd": {
+    "value": 70
+  },
+  "Headchance": {
+    "value": 25
+  },
+  "Ignore": {
+    "value": 50
+  },
+  "ArmorMod": {
+    "value": 75
+  },
+  "Overseer": {
+    "value": 1
+  },
+  "XbowMastery": {
+    "value": 1
+  }
+}

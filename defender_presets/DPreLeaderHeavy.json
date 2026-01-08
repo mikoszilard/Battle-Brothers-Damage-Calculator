@@ -1,0 +1,17 @@
+{
+  "Def_HP": {
+    "value": 100
+  },
+  "Def_Helmet": {
+    "value": 250
+  },
+  "Def_Armor": {
+    "value": 210
+  },
+  "Def_Resolve": {
+    "value": 70
+  },
+  "NineLives": {
+    "value": 1
+  }
+}

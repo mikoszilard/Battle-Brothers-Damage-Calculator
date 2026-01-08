@@ -1,0 +1,59 @@
+{
+  "Data Returns": {
+    "Trials": {
+      "value": 100000,
+      "comment": "Number of trials to run through. More trials leads to more accurate results but longer compute times."
+    },
+    "DeathMean": {
+      "value": 1,
+      "comment": "Returns the average number of hits until death."
+    },
+    "DeathStDev": {
+      "value": 1,
+      "comment": "Returns standard deviation of hits until death."
+    },
+    "DeathPercent": {
+      "value": 1,
+      "comment": "Returns % chance of death by each hit."
+    },
+    "InjuryMean": {
+      "value": 1,
+      "comment": "Returns average number of hits until first injury."
+    },
+    "InjuryPercent": {
+      "value": 0,
+      "comment": "Returns % chance of first injury by each hit."
+    },
+    "HeavyInjuryMean": {
+      "value": 1,
+      "comment": "Returns average number of hits until chance of first heavy injury (heavy injuries are not guaranteed even when threshold is met)."
+    },
+    "HeavyInjuryPercent": {
+      "value": 0,
+      "comment": "Returns % chance of first heavy injury chance by each hit."
+    },
+    "MoraleChecksTotal": {
+      "value": 0,
+      "comment": "Returns the total number of morale checks before death."
+    },
+    "MoraleMean": {
+      "value": 0,
+      "comment": "Returns average number of hits until first morale check."
+    },
+    "MoralePercent": {
+      "value": 0,
+      "comment": "Returns % chance of first morale check by each hit."
+    },
+    "MoraleDropsMean": {
+      "value": 0,
+      "comment": "Returns average number of hits to drop morale to each morale level."
+    },
+    "MoraleDropsPercent": {
+      "value": 0,
+      "comment": "Returns % chance of dropping morale to each morale level by each hit."
+    }
+  }
+}
+
+
+

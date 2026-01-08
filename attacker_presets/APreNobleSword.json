@@ -1,0 +1,29 @@
+{
+  "Mind": {
+    "value": 45
+  },
+  "Maxd": {
+    "value": 50
+  },
+  "Headchance": {
+    "value": 25
+  },
+  "Ignore": {
+    "value": 20
+  },
+  "ArmorMod": {
+    "value": 85
+  },
+  "Duelist": {
+    "value": 1
+  },
+  "DoubleGrip": {
+    "value": 1
+  },
+  "CripplingStrikes": {
+    "value": 1
+  },
+  "Executioner": {
+    "value": 1
+  }
+}

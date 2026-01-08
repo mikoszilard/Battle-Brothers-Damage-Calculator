@@ -1,0 +1,29 @@
+{
+  "Mind": {
+    "value": 50
+  },
+  "Maxd": {
+    "value": 100
+  },
+  "Headchance": {
+    "value": 40
+  },
+  "Ignore": {
+    "value": 30
+  },
+  "ArmorMod": {
+    "value": 125
+  },
+  "TwoHander20": {
+    "value": 1
+  },
+  "Flail2HPound": {
+    "value": 1
+  },
+  "FlailMastery": {
+    "value": 1
+  },
+  "Berserker": {
+    "value": 1
+  }
+}

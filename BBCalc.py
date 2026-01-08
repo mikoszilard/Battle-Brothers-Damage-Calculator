@@ -8,408 +8,162 @@
 #If you wish to use an attacker preset, skip the sections related to attacker settings and go to the attacker preset section.
 #If you wish to use a defender preset, skip the sections related to defender settings and go to the defender preset section.
 
-Trials = 100000 #Number of trials to run through. More trials leads to more accurate results but longer compute times.
-
-#Data Returns: Set these values to 1 if you want more data returned, and 0 if you want less data returned.
-#Note: If injuries/morale do not occur because defender is Undead then they will not display even if checked here.
-#Note: Morale is a lot more dynamic in game than I can represent in a 1v1 sandbox. Please keep that in mind when looking at morale related data.
-DeathMean = 1          #Returns the average number of hits until death.
-DeathStDev = 1         #Returns standard deviation of hits until death.
-DeathPercent = 1       #Returns % chance of death by each hit.
-InjuryMean = 1         #Returns average number of hits until first injury.
-InjuryPercent = 0      #Returns % chance of first injury by each hit.
-HeavyInjuryMean = 1    #Returns average number of hits until chance of first heavy injury (heavy injuries are not guaranteed even when threshold is met).
-HeavyInjuryPercent = 0 #Returns % chance of first heavy injury chance by each hit.
-MoraleChecksTotal = 0  #Returns the total number of morale checks before death.
-MoraleMean = 0         #Returns average number of hits until first morale check.
-MoralePercent = 0      #Returns % chance of first morale check by each hit.
-MoraleDropsMean = 0    #Returns average number of hits to drop morale to each morale level.
-MoraleDropsPercent = 0 #Returns % chance of dropping morale to each morale level by each hit.
-
-#Attacker Stats: #Example is Ancient Bladed Pike, follow that formatting. If you wish to use a attacker Preset, then skip this section.
-Mind = 55        #Mind = 55
-Maxd = 80        #Maxd = 80
-Headchance = 30  #Headchance = 30
-Ignore = 30      #Ignore = 30
-ArmorMod = 125   #ArmorMod = 125
-
-#Defender Stats: #Note: If you wish to use a defender Preset, skip the defender sections and check the Preset section instead.
-Def_HP = 100
-Def_Helmet = 120
-Def_Armor = 95 
-Fatigue = -15           #Fatigue value only effects Nimble.
-Def_Resolve = 55        #Used only if morale drop data returns are enabled.
-
-#DEFENDER FLAGS: Set these values to 1 if they apply and 0 otherwise. If you select a Preset then leave these on 0.
-#Perks:
-NineLives = 0
-Resilient = 0           #Reduces Bleeding duration.
-SteelBrow = 0
-Nimble = 0              #Will return Nimble% in the output.
-Forge = 0               #Will return expected bonus armor derived from Forge in the output.
-Indomitable = 0
-#Attachments: Note: Only 1 attachment should be selected.
-#IMPORTANT: Attachments will automatically add armor or subtract Fatigue. Use the base armor/Fatigue values in the Defender Stats section or else you will double dip the attachment.
-Wolf_Hyena = 0          #+15 armor.
-LindwurmCloak = 0       #+60 armor, -3 Fatigue.
-AdFurPad = 0            #Additional Fur Padding. 33% reduced armor ignoring damage. -2 Fatigue.
-Boneplate = 0           #Absorbs first body hit. -2 Fatigue.
-HornPlate = 0           #Only select against melee attacks. +30 armor, 10% damage reduction.
-UnholdFurCloak = 0      #Only select against range attacks. +10 armor, 20% damage reduction.
-SerpentSkin = 0         #Only select in Handgonne tests. +30 armor, -2 Fatigue, 33% damage reduction.
-#Light Padding Replacement -- Modify the Fatigue value directly if you wish to apply this. Has no effect except for Nimble.
-#Traits:
-Ironjaw = 0             #Reduces injury susceptibility.
-GloriousEndurance = 0   #The Bear's unique trait. Reduces damage by 5% each time you are hit, up to a 25% max reduction.
-#Ijirok Armor:          #Choose one between Heal10/Heal20 and one between 1 or 2 Turn Heal interval. 
-#Note: Ijirok tests are imperfect in a sandbox calculator. 1v1 tests are biased in its favor, while lack of hit chance is biased against it.
-IjirokHeal10 = 0        #Ijirok armor passive for one piece. Heals 10 HP at start of player turn.
-IjirokHeal20 = 0        #Ijirok armor passive for both pieces. Heals 20 HP at start of player turn.
-Ijirok1TurnHeal = 0     #Applies Ijirok healing after every attack.
-Ijirok2TurnHeal = 0     #Applies Ijirok healing after every other attack, better simulating 4AP enemies/weapons, or being attacked by multiple enemies per turn.
-
-#ATTACKER FLAGS: Set these values to 1 if they apply and 0 otherwise. If you select a Preset then leave these on 0.
-#Weapons:
-DoubleGrip = 0          #Only 1Handers are valid for DoubleGrip. Dagger Puncture tests should not be given DoubleGrip.
-TwoHander20 = 0         #Damage +20. Applies to the single target 2Hander attacks Cudgel (Mace), Pound (Flail), Smite (Hammer), Overhead Strike (Long/GreatSword).
-FlailLash = 0           #Gaurantees headshot. Also apply to 3Head Hail special.
-Flail3Head = 0          #3Head Flail. Returns number of swings rather than number of hits.
-Flail2HPound = 0        #Ignore +10% on body hits and +20% on headshots. Applies to 2H Flail Pound attack. Apply the +20 damage from Pound using the TwoHander20 switch.
-FlailMastery = 0        #Flail Mastery. Will apply an extra 10% armor ignore on headshots for Pound. Does nothing unless Flail2HPound is set.
-Hammer10 = 0            #Guarantees at least 10 hp damage, applies to 1H Hammer and Polehammer.
-DestroyArmor = 0        #Will use Destroy Armor once and then switch to normal attacks.
-DestroyArmorMastery = 0 #Hammer Mastery. Will use Destroy Armor once and then switch to normal attacks.
-DestroyArmorTwice = 0   #Uses Destroy Armor two times instead of 1. Does nothing unless DestroyArmor or DestroyArmorMastery are set.
-AoE2HHammer = 0         #Applies to Shatter, reduces Ignore by 10%.
-Axe1H = 0               #Applies bonus damage to Headshots. Gets negated by SteelBrow.
-SplitMan = 0            #Applies to single target 2HAxe except for Longaxe.
-AoE2HAxe = 0            #Applies to Round Swing and Split in Two (Bardiche), reduces Ignore by 10%.
-CleaverBleed = 0        #5 bleed damage per bleed tick.
-CleaverMastery = 0      #10 bleed damage per bleed tick. 
-Decapitate = 0          #Cleaver Decapitate. Will use Decapitate for all attacks.
-SmartDecap50 = 0        #Switches from normal Cleaver attacks to Decapitate once opposing hp is <= 50%.
-SmartDecap33 = 0        #Switches from normal Cleaver attacks to Decapitate once opposing hp is <= 33.33%.
-Shamshir = 0            #Shamshir special Gash, acts like Crippling Strikes.
-ShamshirMastery = 0     #Sword Mastery with Gash, 50% reduction to injury threshold instead of 33%.
-Sword2HSplit = 0        #Ignore +5%. Applies to Greatsword Split attack. Does not apply to Overhead or Swing.
-Puncture = 0            #Dagger Puncture. Do not apply Double Grip
-Deathblow = 0           #Qatal special. Ignore +20%. Damage x1.33. Assumes target is always setup for Deathblow value in calculation.
-Spearwall = 0           #Warning: May take a long time to compute against durable targets, considering lowering number of trials. 
-AimedShot = 0           #HP Damage +10% for Bows. +5% Armor Ignore.
-XbowMastery = 0         #Ignore +20%.
-R2Throw = 0             #Throwing Mastery for 1 or 2 Range.
-R3Throw = 0             #Throwing Mastery for 3 Range.
-Scatter = 0             #Ranged attacks that hit an unintended target deal 75% damage.
-#Perks:
-CripplingStrikes = 0
-Executioner = 0
-HeadHunter = 0          #Will carry over HH stacks between kills as happens in game.
-Duelist = 0             #All Duelists should also be given DoubleGrip except for Throwing weapons.
-KillingFrenzy = 0
-Fearsome = 0            #Will also return # of extra Fearsome checks, which are all attacks that deal 1-14 damage. Assign Attacker Resolve below.
-Atk_Resolve = 50        #Only used if Fearsome is selected. 15% of Resolve is applied as a penalty to defender Resolve during morale checks.
-#Traits:
-Brute = 0               #Headshot damage +15%.
-Drunkard = 0            #Damage +10%.
-Huge = 0                #Damage +10%.
-Tiny = 0                #Damage -15%.
-#Backgrounds:
-Juggler = 0             #Headchance +5%.
-KillerOnTheRun = 0      #Headchance +10%.
-#Injuries:
-BrokenArm = 0           #Damage -50%. Heavy blunt/body.
-SplitShoulder = 0       #Damage -50%. Heavy cutting/body.
-CutArmSinew = 0         #Damage -40%. Light cutting/body.
-InjuredShoulder = 0     #Damage -25%. Light piercing/body.
-#Other:
-Dazed = 0               #Damage -25%. Set this if you want to simulate the attacker always being Dazed.
-Distracted = 0          #Damage -35%. Set this if you want to simulate the attacker always being Distracted (applied by Nomads).
-Mushrooms = 0           #Damage +25%. Set this to simulate a Mushroom enhanced brother.
-
-#RACE FLAGS (ATTACKER): Set these values to 1 if they apply and 0 otherwise. If late game only set the second option. #If you use a Preset then leave these on 0.
-Young = 0               #Damage +15%.
-Berserker = 0           #Damage +20%.
-BerserkerDay190 = 0     #Damage +30%.
-Warrior = 0             #Damage +15%.
-WarriorDay200 = 0       #Damage +25%.
-Warlord = 0             #Damage +35%.
-WarlordDay200 = 0       #Damage +45%.
-Conqueror = 0           #Damage +35%. Monolith.
-FallenBetrayer = 0      #Damage +25%. Watermill.
-FallenHeroDay100 = 0    #Damage +10%.
-ArmoredZombieDay100 = 0 #Damage +10%.
-BarbKing = 0            #Damage +20%.
-HedgeKnight = 0         #Damage +20%.
-BrigandLeader = 0       #Armor Damage + 20%.
-Ambusher = 0            #Ignore * 1.25
-Skirmisher = 0          #Ignore * 1.25
-Overseer = 0            #Ignore * 1.1
-Wolfrider = 0           #Ignore * 1.25
-MasterArcher = 0        #Ignore * 1.25
-FrenziedDirewolf = 0    #Damage +20%.
-UnholdDay90 = 0         #Damage +10%.
-LindwurmDay170 = 0      #Damage +10%.
-
-#RACE FLAGS (DEFENDER): Set these values to 1 if they apply and 0 otherwise.
-Undead = 0              #Immunity to Injury, Bleeding, and Morale.
-Savant = 0              #Immunity to Injury and Morale.
-SkeletonVsPierce = 0    #50% health damage reduction for Ancient Dead and Alps vs. Daggers, Spears, and Pikes.
-SkeletonVsJavelin = 0   #75% health damage reduction for Ancient Dead and Alps vs. Javelins. 
-SkeletonVsArrow = 0     #90% health damage reduction for Anciend Dead and Alps vs. Arrows.
-PossessedUndead = 0     #25% damage reduction. Necromancer buff.
-FallenBetrayerD = 0     #25% armor damage reduction for Watermill Betrayers.
-
-#Attacker Preset: Set these values to 1 if you wish to use a attacker preset, and 0 otherwise.
-#A preset will atutomatically set attacker stats and attacker perks.
-#Attacker presets do not include the late game day related buffs that some races get.
-#Does not disable perks that shouldn't be active. For example, don't activate Duelist and then check the Chosen Preset.
-APreAncientSword = 0    #Ancient Dead: 38-43, 20% Ignore, 80% Armor, Fearsome.
-APreBladedPike = 0      #Ancient Dead: 55-80, 30% Ignore, 125% Armor, 30% Head, Fearsome.
-APreWarscytheAoE = 0    #Ancient Dead: 55-80, 25% Ignore, 105% Armor, Fearsome.
-APreCryptCleaver = 0    #Ancient Dead: 60-80, 25% Ignore, 120% Armor, Fearsome, Cleaver Mastery.
-APreKhopesh = 0         #Necrosavant: 35-55, 25% Ignore, 120% Armor, HeadHunter, Crippling, Double Grip, CleaverBleed.
-APreFHGreatAxe = 0      #Fallen Hero: 80-100, 40 %Ignore, 150% Armor, Fearsome, Split Man.
-APreBerserkChain = 0    #Orc Berserker: 50-100, 30% Ignore, 125% Armor, 40% Head, TwoHander20, Flail2HPound, FlailMastery, Berserker.
-APreHeadSplitter = 0    #Orc Young/Warrior: 35-65, 30% Ignore, 130% Armor, 1HAxe, Warrior.
-APreHeadChopper = 0     #Orc Young/Warrior: 40-70, 25% Ignore, 110% Armor, Cleaver Mastery, Warrior.
-APreMansplitter = 0     #Orc Warlord: 90-120, 40% Ignore, 160% Armor, Split Man, Fearsome, Warlord.
-APreReinBoondock = 0    #Goblin Ambusher: 30-50, 35% Ignore, 60% Armor, Ambusher.
-APreSpikedImpaler = 0   #Goblin Overseer: 50-70, 50% Ignore, 75% Armor, Overseer, Xbow Mastery.
-APre2HSpikedMace = 0    #Chosen: 50-70, 60% Ignore, 115% Armor, Crippling, Executioner, TwoHander20.
-APre2HSkullHammer = 0   #Chosen: 45-65, 60% Ignore, 180% Armor, Crippling, Executioner, TwoHander20.
-APreHeavyRustyAxe = 0   #Chosen: 75-90, 50% Ignore, 150% Armor, Crippling, Executioner, Split Man.
-APreRustyWarblade = 0   #Chosen: 60-80, 35% Ignore, 110% Armor, Crippling, Executioner, Cleaver Mastery.
-APreBillhook = 0        #Billman: 55-85, 30% Ignore, 140% Armor, 30% Head.
-APreHeavyXbow = 0       #Arbalester: 50-70, 50% Ignore, 75% Armor, XbowMastery.
-APreFightingAxe = 0     #Knight: 35-55, 30% Ignore, 130% Armor, 1HAxe, Crippling, Executioner.
-APreWingedMace = 0      #Sergeant: 35-55, 40% Ignore, 110% Armor, Duelist, Double Grip
-APreGreatsword = 0      #Zweihander: 85-100, 25% Ignore, 100% Armor, 30% Head, TwoHander20.
-APreFlailDGrip = 0      #Raider: 25-55, 30% Ignore, 100% Armor, 35% Head, Double Grip, Executioner.
-APreLongAxe = 0         #Raider: 70-95, 30% Ignore, 110% Armor, 30% Head, Executioner. 
-APreMedXbow = 0         #Marksman: 40-60, 50% Ignore, 70% Armor, Xbow Mastery.
-APreNobleSword = 0      #Swordmaster: 45-50, 20% Ignore, 85% Armor, Duelist, Double Grip, Crippling, Executioner.
-APreWarbow = 0          #Master Archer: 50-70, 35% Ignore, 60% Armor, Crippling, Executioner, HeadHunter, Master Archer. 
-APrePoleMace = 0        #Conscript: 60-75, 40% Ignore, 120% Armor, 30% Head.
-APreHandgonne = 0       #Gunner: 35-75, 25% Ignore, 90% Armor, Fearsome.
-APre2HScimitar = 0      #Officer: 65-85, 25% Ignore, 110% Armor, Crippling, Executioner, Cleaver Mastery.
-APreQatal = 0           #Assassin: 30-45, 20% Ignore, 70% Armor, Duelist, Double Grip, Executioner.
-APreFDirewolf = 0       #Frenzied Direwolf: 30-50, 20% Ignore, 70% Armor, Executioner, Frenzied Direwolf.
-APreNachTier3 = 0       #Tier 3 Nachzehrer: 55-80, 10% Ignore, 75% Armor.
-APreLindwurm = 0        #Lindwurm Head: 80-140, 35% Ignore, 150% Armor, Fearsome.
-APreUnhold = 0          #Unhold: 40-80, 40% Ignore, 80% Armor, Crippling.
-APreSchrat = 0          #Schrat: 70-100, 50% Ignore, 80% Armor, Crippling.
-
-#Defender Preset: Set these values to 1 if you wish to use a defender preset, and 0 otherwise.
-#A preset will automatically set defender stats and defender perks.
-#Does not disable perks that shouldn't be active. For example, don't activate Nimble and then check the Orc Warrior Preset.
-DPreNimbleBro = 0       # 120hp, 120/95, Nimble (A generic Nimble line with just Nimble).
-DPreNimbleBroBP = 0     # 120hp, 120/80 Nimble, Bone Plates.
-DPreForgeBro = 0        # 80hp, 300/300, Forge (A generic Forge line with just Forge).
-DPreForgeBroAFP = 0     # 80hp, 300/300, Forge, Additional Fur Padding.
-DPreAncientLegion = 0   # 55hp, 130/135, Forge, SteelBrow, Undead. (Manually apply Skeleton flag if necessary).
-DPreHonorGuard = 0      # 65hp, 180/210, Forge, SteelBrow, Undead. (Manually apply Skeleton flag if necessary).
-DPreArmGangerHeavy = 0  # 130hp, 140/115, Forge, Undead.
-DPreFHeroHeavy = 0      # 180hp, 255/260, Forge, Undead.
-DPreYoungHeavy = 0      # 125hp, 120/120.
-DPreBerserkerHeavy = 0  # 250hp, 120/110, Resilient.
-DPreWarriorLight = 0    # 200hp, 240/280, Resilient.
-DPreWarriorHeavy = 0    # 200hp, 360/400, Resilient.
-DPreWarlord = 0         # 300hp, 500/500.
-DPreSkirmisherHeavy = 0 # 40hp, 90/90.
-DPreAmbusher = 0        # 40hp, 25/35.
-DPreShaman = 0          # 70hp, 35/45.
-DPreOverseer = 0        # 70hp, 120/180.
-DPreReaverHeavy = 0     # 120hp, 145/95, Resilient.
-DPreChosenLight = 0     # 130hp, 145/140, Forge, Resilient.
-DPreChosenHeavy = 0     # 130hp, 190/230, Forge, Resilient.
-DPreBarbKing = 0        # 150hp, 250/270, Forge, Resilient.
-DPreBeastmaster = 0     # 70hp, 130/95, Resilient.
-DPreFootmanHeavy = 0    # 70hp, 215/150, Forge.
-DPreBillman = 0         # 70hp, 80/130, Forge.
-DPreArbalester = 0      # 60hp, 80/65.
-DPreBannerHeavy = 0     # 80hp, 215/150, SteelBrow.
-DPreKnight = 0          # 135hp, 300/300, Forge. 
-DPreSergeant = 0        # 100hp, 0/150, Nimble, SteelBrow, Resilient. (-18 Fat)
-DPreZweiHeavy = 0       # 90hp, 160/240, Forge, SteelBrow. 
-DPreRaiderHeavy = 0     # 75hp, 140/115.
-DPreMarkman = 0         # 60hp, 45/70.
-DPreLeaderHeavy = 0     # 100hp, 250/210, NineLives.
-DPreMercenaryHeavy = 0  # 90hp, 230/260, Forge.
-DPreMercRange = 0       # 65hp, 115/115, Nimble. (-18 Fat)
-DPreHedgeKnight = 0     # 150hp, 300/300, Forge, Resilient.
-DPreSwordmaster = 0     # 70hp, 80/115, Nimble, SteelBrow. (-16 Fat)
-DPreMasterArcher = 0    # 80hp, 30/115, Nimble, SteelBrow. (-12 Fat)
-DPreOutlawHeavy = 0     # 75hp, 125/105.
-DPreConscript = 0       # 55hp, 105/110, Nimble. (-16 Fat)
-DPreOfficer = 0         # 110hp, 290/290, Forge.
-DPreAssassinHeavy = 0   # 80hp, 140/120, Nimble. (-15 Fat)
-
-# ------------------------------------------------------------------------
-#IMPORTANT --- ALL BELOW FIELDS SHOULD NOT BE MODIFIED. --- IMPORTANT
-#DO NOT MODIFY BELOW FIELDS UNLESS YOU KNOW WHAT YOU ARE DOING.
-
-#Dependencies:
+import json
+import sys
+import os
+import argparse
 import random
 import statistics
 import collections
 import math
-import sys
 
-#Attacker presets:
-if APreAncientSword == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Fearsome, Atk_Resolve = 38, 43, 25, 20, 80, 1, 100
-if APreBladedPike == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Fearsome, Atk_Resolve = 55, 80, 30, 30, 125, 1, 100
-if APreWarscytheAoE == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Fearsome, Atk_Resolve = 55, 80, 25, 25, 105, 1, 130
-if APreCryptCleaver == 1: 
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Fearsome, Atk_Resolve, CleaverMastery = 60, 80, 25, 25, 120, 1, 130, 1
-if APreKhopesh == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, HeadHunter, CripplingStrikes, DoubleGrip, CleaverBleed = 35, 55, 25, 25, 120, 1, 1, 1, 1
-if APreFHGreatAxe == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Fearsome, Atk_Resolve, SplitMan = 80, 100, 25, 40, 150, 1, 130, 1
-if APreBerserkChain == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, TwoHander20, Flail2HPound, FlailMastery, Berserker = 50, 100, 40, 30, 125, 1, 1, 1, 1
-if APreHeadSplitter == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Axe1H, Warrior = 35, 65, 25, 30, 130, 1, 1
-if APreHeadChopper == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, CleaverMastery, Warrior = 40, 70, 25, 25, 110, 1, 1
-if APreMansplitter == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, SplitMan, Fearsome, Atk_Resolve, Warlord = 90, 120, 25, 40, 160, 1, 1, 90, 1
-if APreReinBoondock == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Ambusher = 30, 50, 25, 35, 60, 1
-if APreSpikedImpaler == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Overseer, XbowMastery = 50, 70, 25, 50, 75, 1, 1
-if APre2HSpikedMace == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, CripplingStrikes, Executioner, TwoHander20 = 50, 70, 25, 60, 115, 1, 1, 1
-if APre2HSkullHammer == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, CripplingStrikes, Executioner, TwoHander20 = 45, 65, 25, 60, 180, 1, 1, 1
-if APreHeavyRustyAxe == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, CripplingStrikes, Executioner, SplitMan = 75, 90, 25, 50, 150, 1, 1, 1
-if APreRustyWarblade == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, CripplingStrikes, Executioner, CleaverMastery = 60, 80, 25, 35, 110, 1, 1, 1
-if APreBillhook == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod = 55, 85, 30, 30, 140
-if APreHeavyXbow == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, XbowMastery = 50, 70, 25, 50, 75, 1
-if APreFightingAxe == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Axe1H, CripplingStrikes, Executioner = 35, 55, 25, 30, 130, 1, 1, 1
-if APreWingedMace == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Duelist, DoubleGrip = 35, 55, 25, 40, 110, 1, 1
-if APreGreatsword == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, TwoHander20 = 85, 100, 30, 25, 100, 1
-if APreFlailDGrip == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Executioner, DoubleGrip = 25, 55, 35, 30, 100, 1, 1
-if APreLongAxe == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Executioner = 70, 95, 30, 30, 110, 1 
-if APreMedXbow == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, XbowMastery = 40, 60, 25, 50, 70, 1
-if APreNobleSword == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Duelist, DoubleGrip, CripplingStrikes, Executioner = 45, 50, 25, 20, 85, 1, 1, 1, 1
-if APreWarbow == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, CripplingStrikes, Executioner, MasterArcher, HeadHunter = 50, 70, 25, 35, 60, 1, 1, 1, 1
-if APrePoleMace == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod = 60, 75, 30, 40, 120
-if APreHandgonne == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Fearsome, Atk_Resolve = 35, 75, 25, 25, 90, 1, 70
-if APre2HScimitar == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, CleaverMastery, CripplingStrikes, Executioner = 65, 85, 25, 25, 110, 1, 1, 1
-if APreQatal == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Duelist, DoubleGrip, Executioner = 30, 45, 25, 20, 70, 1, 1, 1
-if APreFDirewolf == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Executioner, FrenziedDirewolf = 30, 50, 25, 20, 70, 1, 1
-if APreNachTier3 == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod = 55, 80, 25, 10, 75
-if APreLindwurm == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, Fearsome, Atk_Resolve = 80, 140, 25, 35, 150, 1, 180
-if APreUnhold == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, CripplingStrikes = 40, 80, 25, 40, 80, 1
-if APreSchrat == 1:
-    Mind, Maxd, Headchance, Ignore, ArmorMod, CripplingStrikes = 70, 100, 25, 50, 80, 1
+# Argument parser setup
+parser = argparse.ArgumentParser(description='Battle Brothers Damage Calculator')
+parser.add_argument('--data-returns', default=None, help='Path to Data Returns JSON config file')
+parser.add_argument('--attacker', default=None, help='Path to Attacker Stats JSON config file')
+parser.add_argument('--defender', default=None, help='Path to Defender Stats JSON config file')
+args = parser.parse_args()
 
-#Defender presets:
-if DPreNimbleBro == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Fatigue, Nimble = 120, 120, 95, 50, -15, 1
-if DPreNimbleBroBP == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Fatigue, Nimble, Boneplate = 120, 120, 80, 50, -13, 1, 1
-if DPreForgeBro == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge = 80, 300, 300, 50, 1
-if DPreForgeBroAFP == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge, AdFurPad = 80, 300, 300, 50, 1, 1
-if DPreAncientLegion == 1:
-    Def_HP, Def_Helmet, Def_Armor, Forge, SteelBrow, Undead = 55, 130, 135, 1, 1, 1
-if DPreHonorGuard == 1:
-    Def_HP, Def_Helmet, Def_Armor, Forge, SteelBrow, Undead = 65, 180, 210, 1, 1, 1
-if DPreArmGangerHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Forge, Undead = 130, 140, 115, 1, 1
-if DPreFHeroHeavy ==  1:
-    Def_HP, Def_Helmet, Def_Armor, Forge, Undead = 180, 255, 260, 1, 1
-if DPreYoungHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve = 125, 120, 120, 65
-if DPreBerserkerHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Resilient = 250, 120, 110, 90, 1
-if DPreWarriorLight == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Resilient = 200, 240, 280, 75, 1
-if DPreWarriorHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Resilient = 200, 360, 400, 75, 1
-if DPreWarlord == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve = 300, 500, 500, 90
-if DPreSkirmisherHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve = 40, 90, 90, 55
-if DPreAmbusher == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve = 40, 25, 35, 45
-if DPreShaman == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve = 70, 35, 45, 70
-if DPreOverseer == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve = 70, 120, 180, 70
-if DPreReaverHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Resilient = 120, 145, 95, 80, 1
-if DPreChosenLight == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge, Resilient = 130, 145, 140, 90, 1, 1
-if DPreChosenHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge, Resilient = 130, 190, 230, 90, 1, 1
-if DPreBarbKing == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge, Resilient = 150, 250, 270, 110, 1, 1
-if DPreBeastmaster == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Resilient = 70, 130, 95, 90, 1
-if DPreFootmanHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge = 70, 215, 150, 60,  1
-if DPreBillman == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge = 70, 80, 130, 60, 1
-if DPreArbalester == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve = 60, 80, 65, 60
-if DPreBannerHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, SteelBrow = 80, 215, 150, 80, 1
-if DPreKnight == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge = 135, 300, 300, 90, 1
-if DPreSergeant == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Fatigue, Nimble, SteelBrow, Resilient = 100, 0, 150, 80, -18, 1, 1, 1
-if DPreZweiHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge, SteelBrow = 90, 160, 240, 70, 1, 1
-if DPreRaiderHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve = 75, 140, 115, 55
-if DPreMarkman == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve = 60, 45, 70, 50
-if DPreLeaderHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, NineLives = 100, 250, 210, 70, 1
-if DPreMercenaryHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge = 90, 230, 260, 70, 1
-if DPreMercRange == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Fatigue, Nimble = 65, 115, 115, 70, -18, 1
-if DPreHedgeKnight == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge, Resilient = 150, 300, 300, 90, 1, 1
-if DPreSwordmaster == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Fatigue, Nimble, SteelBrow = 70, 80, 115, 90, -16, 1, 1
-if DPreMasterArcher == 1:   
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Fatigue, Nimble, SteelBrow = 80, 30, 115, 70, -12, 1, 1
-if DPreOutlawHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve = 75, 125, 105, 60
-if DPreConscript == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Fatigue, Nimble = 55, 105, 110, 70, -16, 1
-if DPreOfficer == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Forge = 110, 290, 290, 80, 1
-if DPreAssassinHeavy == 1:
-    Def_HP, Def_Helmet, Def_Armor, Def_Resolve, Fatigue, Nimble = 80, 140, 120, 85, -15, 1
+def load_config(file_path, config_type):
+    if not os.path.exists(file_path):
+        print(f"Error: {config_type} config file '{file_path}' not found.")
+        sys.exit(1)
+    
+    try:
+        with open(file_path, 'r') as f:
+            data = json.load(f)
+            
+            flat_config = {}
+            
+            # Helper to flatten nested dictionaries
+            def flatten(d):
+                for key, value in d.items():
+                    if isinstance(value, dict):
+                        if "value" in value:
+                            # It's a leaf node in our schema: {"Key": {"value": val, "comment": ...}}
+                            flat_config[key] = value["value"]
+                        else:
+                            # It's a category/group: recurse
+                            flatten(value)
+                    else:
+                        # It's a simple key-value pair
+                        flat_config[key] = value
+
+            flatten(data)
+            return flat_config
+
+    except json.JSONDecodeError as e:
+        print(f"Error parsing JSON in '{file_path}': {e}")
+        sys.exit(1)
+    except Exception as e:
+        print(f"Error loading {config_type} config: {e}")
+        sys.exit(1)
+
+# Initialize all flags to 0 by default
+# This ensures that if they are missing from the JSON config, the script doesn't crash.
+
+# Attacker Flags
+attacker_flags = [
+    "DoubleGrip", "TwoHander20", "FlailLash", "Flail3Head", "Flail2HPound", "FlailMastery", "Hammer10", 
+    "DestroyArmor", "DestroyArmorMastery", "DestroyArmorTwice", "AoE2HHammer", "Axe1H", "SplitMan", 
+    "AoE2HAxe", "CleaverBleed", "CleaverMastery", "Decapitate", "SmartDecap50", "SmartDecap33", 
+    "Shamshir", "ShamshirMastery", "Sword2HSplit", "Puncture", "Deathblow", "Spearwall", "AimedShot", 
+    "XbowMastery", "R2Throw", "R3Throw", "Scatter", "CripplingStrikes", "Executioner", "HeadHunter", 
+    "Duelist", "KillingFrenzy", "Fearsome", "Brute", "Drunkard", "Huge", "Tiny", "Juggler", 
+    "KillerOnTheRun", "BrokenArm", "SplitShoulder", "CutArmSinew", "InjuredShoulder", "Dazed", 
+    "Distracted", "Mushrooms"
+]
+
+# Attacker Race Flags
+attacker_race_flags = [
+    "Young", "Berserker", "BerserkerDay190", "Warrior", "WarriorDay200", "Warlord", "WarlordDay200", 
+    "Conqueror", "FallenBetrayer", "FallenHeroDay100", "ArmoredZombieDay100", "BarbKing", "HedgeKnight", 
+    "BrigandLeader", "Ambusher", "Skirmisher", "Overseer", "Wolfrider", "MasterArcher", "FrenziedDirewolf", 
+    "UnholdDay90", "LindwurmDay170"
+]
+
+# Defender Flags
+defender_flags = [
+    "NineLives", "Resilient", "SteelBrow", "Nimble", "Forge", "Indomitable", "Wolf_Hyena", "LindwurmCloak", 
+    "AdFurPad", "Boneplate", "HornPlate", "UnholdFurCloak", "SerpentSkin", "Ironjaw", "GloriousEndurance", 
+    "IjirokHeal10", "IjirokHeal20", "Ijirok1TurnHeal", "Ijirok2TurnHeal"
+]
+
+# Defender Race Flags
+defender_race_flags = [
+    "Undead", "Savant", "SkeletonVsPierce", "SkeletonVsJavelin", "SkeletonVsArrow", "PossessedUndead", 
+    "FallenBetrayerD"
+]
+
+all_flags = attacker_flags + attacker_race_flags + defender_flags + defender_race_flags
+
+for flag in all_flags:
+    globals()[flag] = 0
+
+globals()["Atk_Resolve"] = 50 # Default value
+
+# 1. Load Base Configurations
+# These files MUST exist for the script to function as they define the defaults.
+data_returns_config = load_config('data_returns.json', "Data Returns (Base)")
+attacker_config = load_config('attacker.json', "Attacker (Base)")
+defender_config = load_config('defender.json', "Defender (Base)")
+
+# Update globals with base configs
+globals().update(data_returns_config)
+globals().update(attacker_config)
+globals().update(defender_config)
+
+# 2. Load Overrides from CLI Arguments
+if args.data_returns:
+    print(f"Loading Data Returns Override: {args.data_returns}")
+    override_config = load_config(args.data_returns, "Data Returns (Override)")
+    globals().update(override_config)
+
+if args.attacker:
+    print(f"Loading Attacker Override: {args.attacker}")
+    override_config = load_config(args.attacker, "Attacker (Override)")
+    # We update the 'attacker_config' dict too, so we can check for Presets in it later
+    attacker_config.update(override_config) 
+    globals().update(override_config)
+
+if args.defender:
+    print(f"Loading Defender Override: {args.defender}")
+    override_config = load_config(args.defender, "Defender (Override)")
+    # We update the 'defender_config' dict too, so we can check for Presets in it later
+    defender_config.update(override_config)
+    globals().update(override_config)
+
+# 3. Load Presets (from the now consolidated configs)
+if "AttackerPresetFile" in attacker_config and attacker_config["AttackerPresetFile"]:
+    preset_path = attacker_config["AttackerPresetFile"]
+    print(f"Loading Attacker Preset from: {preset_path}")
+    if os.path.exists(preset_path):
+        attacker_preset_config = load_config(preset_path, "Attacker Preset")
+        globals().update(attacker_preset_config)
+    else:
+        print(f"Warning: Attacker preset file '{preset_path}' not found.")
+
+if "WeaponPresetFile" in attacker_config and attacker_config["WeaponPresetFile"]:
+    preset_path = attacker_config["WeaponPresetFile"]
+    print(f"Loading Weapon Preset from: {preset_path}")
+    if os.path.exists(preset_path):
+        weapon_preset_config = load_config(preset_path, "Weapon Preset")
+        globals().update(weapon_preset_config)
+    else:
+        print(f"Warning: Weapon preset file '{preset_path}' not found.")
+
+if "DefenderPresetFile" in defender_config and defender_config["DefenderPresetFile"]:
+    preset_path = defender_config["DefenderPresetFile"]
+    print(f"Loading Defender Preset from: {preset_path}")
+    if os.path.exists(preset_path):
+        defender_preset_config = load_config(preset_path, "Defender Preset")
+        globals().update(defender_preset_config)
+    else:
+        print(f"Warning: Defender preset file '{preset_path}' not found.")
+
+# ------------------------------------------------------------------------
+# IMPORTANT --- ALL BELOW FIELDS SHOULD NOT BE MODIFIED. --- IMPORTANT
+# DO NOT MODIFY BELOW FIELDS UNLESS YOU KNOW WHAT YOU ARE DOING.
 
 #Error Handling
 if (Mind == 0 and Maxd == 0) or Mind < 0 or Maxd < 0:

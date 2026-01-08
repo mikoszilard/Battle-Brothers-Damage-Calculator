@@ -1,0 +1,26 @@
+{
+  "Mind": {
+    "value": 25
+  },
+  "Maxd": {
+    "value": 35
+  },
+  "Ignore": {
+    "value": 40
+  },
+  "ArmorMod": {
+    "value": 70
+  },
+  "action_points": {
+    "value": 4
+  },
+  "fatigue_cost": {
+    "value": 13
+  },
+  "mastery_fatigue_cost": {
+    "value": 10
+  },
+  "DoubleGrip": {
+    "value": 1
+  }
+}

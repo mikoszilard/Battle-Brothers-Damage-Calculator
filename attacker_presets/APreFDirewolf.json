@@ -1,0 +1,23 @@
+{
+  "Mind": {
+    "value": 30
+  },
+  "Maxd": {
+    "value": 50
+  },
+  "Headchance": {
+    "value": 25
+  },
+  "Ignore": {
+    "value": 20
+  },
+  "ArmorMod": {
+    "value": 70
+  },
+  "Executioner": {
+    "value": 1
+  },
+  "FrenziedDirewolf": {
+    "value": 1
+  }
+}

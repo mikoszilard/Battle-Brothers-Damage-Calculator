@@ -1,0 +1,17 @@
+{
+  "Def_HP": {
+    "value": 80
+  },
+  "Def_Helmet": {
+    "value": 215
+  },
+  "Def_Armor": {
+    "value": 150
+  },
+  "Def_Resolve": {
+    "value": 80
+  },
+  "SteelBrow": {
+    "value": 1
+  }
+}

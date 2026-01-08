@@ -1,0 +1,226 @@
+Weapon Type,Handedness,Race,Name,Tier,Skill,Skill Type,AP,Fatigue,Min Damage,Max Damage,Ignores Armor %,Armor Damage %,Shield Damage,Range,Hit Chance Bonus,Chance to hit head,Equip Fatigue,Durability,Worth
+Dagger,1,Human,Knife,1,Stab,Basic,4,7,15,25,20,50,,,,,0,30,30
+Dagger,1,Human,Knife,1,Puncture,Special,4,20,15,25,100,0,,,,,0,30,30
+Dagger,1,Human,Dagger,1,Stab,Basic,4,7,15,35,20,60,,,,,0,40,180
+Dagger,1,Human,Dagger,1,Puncture,Special,4,20,15,35,100,0,,,,,0,40,180
+Dagger,1,Goblin,Notched Blade,2,Slash,Basic,4,10,20,30,20,60,,,10,,0,44,350
+Dagger,1,Goblin,Notched Blade,2,Puncture,Special,4,20,20,30,100,0,,,,,0,44,350
+Dagger,1,Human,Rondel Dagger,3,Stab,Basic,4,7,20,40,20,70,,,,,0,50,400
+Dagger,1,Human,Rondel Dagger,3,Puncture,Special,4,20,20,40,100,0,,,,,0,50,400
+Dagger,1,Southern,Qatal Dagger,3,Stab,Basic,4,7,30,45,20,70,,,,,0,60,1000
+Dagger,1,Southern,Qatal Dagger,3,Deathblow,Special,4,10,30,45,20,70,,,,,0,60,1000
+Sword,1,Ancient,Broken Ancient Sword,0,Slash,Basic,4,10,30,35,20,75,,,10,,-4,24,200
+Sword,1,Ancient,Broken Ancient Sword,0,Riposte,Special,4,20,30,35,20,75,,,,,-4,24,200
+Sword,1,Human,Shortsword,1,Slash,Basic,4,10,30,40,20,75,,,10,,-4,48,350
+Sword,1,Human,Shortsword,1,Riposte,Special,4,20,30,40,20,75,,,,,-4,48,350
+Sword,1,Southern,Saif,1,Slash,Basic,4,10,35,40,20,65,,,10,,-4,48,350
+Sword,1,Southern,Saif,1,Gash,Special,4,20,35,40,20,65,,,,,-4,48,350
+Sword,1,Human,Falchion,2,Slash,Basic,4,10,35,45,20,70,,,10,,-6,48,500
+Sword,1,Human,Falchion,2,Riposte,Special,4,20,35,45,20,70,,,,,-6,48,500
+Sword,1,Goblin,Cruel Falchion,2,Slash,Basic,4,10,35,45,20,70,,,10,,-4,52,900
+Sword,1,Goblin,Cruel Falchion,2,Riposte,Special,4,20,35,45,20,70,,,,,-4,52,900
+Sword,1,Ancient,Ancient Sword,2,Slash,Basic,4,10,38,43,20,80,,,10,,-8,42,850
+Sword,1,Ancient,Ancient Sword,2,Riposte,Special,4,20,38,43,20,80,,,,,-8,42,850
+Sword,1,Southern,Scimitar,2,Slash,Basic,4,10,40,45,20,70,,,10,,-6,48,1000
+Sword,1,Southern,Scimitar,2,Gash,Special,4,20,40,45,20,70,,,,,-6,48,1000
+Sword,1,Human,Arming Sword,2,Slash,Basic,4,10,40,45,20,80,,,10,,-4,56,1250
+Sword,1,Human,Arming Sword,2,Riposte,Special,4,20,40,45,20,80,,,,,-4,56,1250
+Sword,1,Southern,Shamshir,3,Slash,Basic,4,10,45,50,20,75,,,10,,-8,72,2900
+Sword,1,Southern,Shamshir,3,Gash,Special,4,20,45,50,20,75,,,,,-8,72,2900
+Sword,1,Human,Noble Sword,3,Slash,Basic,4,10,45,50,20,85,,,10,,-4,72,3200
+Sword,1,Human,Noble Sword,3,Riposte,Special,4,20,45,50,20,85,,,,,-4,72,3200
+Sword,1,Human,Fencing Sword,3,Slash,Basic,4,10,35,50,20,75,,,10,,-4,48,1550
+Sword,1,Human,Fencing Sword,3,Lunge,Special,4,25,35,50,20,75,,,,,-4,48,1550
+Sword,2,Ancient,Rhomphaia,2,Slash,Basic,4,10,45,65,20,105,,,10,5,-12,42,1300
+Sword,2,Ancient,Rhomphaia,2,Split,Special,6,25,45,65,20,105,,,,5,-12,42,1300
+Sword,2,Ancient,Rhomphaia,2,Swing,Special,6,25,45,65,20,105,,,,5,-12,42,1300
+Sword,2,Human,Warbrand,2,Slash,Basic,4,10,50,75,20,75,,,10,5,-10,64,1600
+Sword,2,Human,Warbrand,2,Split,Special,6,25,50,75,20,75,,,,5,-10,64,1600
+Sword,2,Human,Warbrand,2,Swing,Special,6,25,50,75,20,75,,,,5,-10,64,1600
+Sword,2,Human,Longsword,2,Overhead Strike,Basic,6,15,65,85,25,100,,,5,5,-10,60,1700
+Sword,2,Human,Longsword,2,Split,Special,6,30,65,85,25,100,,,5,5,-10,60,1700
+Sword,2,Human,Longsword,2,Swing,Special,6,30,65,85,25,100,,,5,5,-10,60,1700
+Sword,2,Human,Longsword,2,Split Shield,Special,6,20,65,85,25,100,12,,,5,-10,60,1700
+Sword,2,Human,Greatsword,3,Overhead Strike,Basic,6,15,85,100,25,100,,,5,5,-12,72,3200
+Sword,2,Human,Greatsword,3,Split,Special,6,30,85,100,25,100,,,,5,-12,72,3200
+Sword,2,Human,Greatsword,3,Swing,Special,6,30,85,100,25,100,,,,5,-12,72,3200
+Sword,2,Human,Greatsword,3,Split Shield,Special,6,20,85,100,25,100,16,,,5,-12,72,3200
+Mace,1,Human,Wooden Stick,0,Bash,Basic,4,13,15,25,40,50,,,,,-4,32,35
+Mace,1,Human,Wooden Stick,0,Knock Out,Special,4,25,15,25,40,50,,,,,-4,32,35
+Mace,1,Northern,Claw Club,1,Bash,Basic,4,13,20,30,50,75,,,,,-10,76,100
+Mace,1,Northern,Claw Club,1,Knock Out,Special,4,25,20,30,50,75,,,,,-10,76,100
+Mace,1,Human,Bludgeon,1,Bash,Basic,4,13,20,35,40,75,,,,,-6,64,90
+Mace,1,Human,Bludgeon,1,Knock Out,Special,4,25,20,35,40,75,,,,,-6,64,90
+Mace,1,Southern,Nomad Mace,1,Bash,Basic,4,13,25,35,40,90,,,,,-6,64,100
+Mace,1,Southern,Nomad Mace,1,Knock Out,Special,4,25,25,35,40,90,,,,,-6,64,100
+Mace,1,Southern,Light Southern Mace,2,Bash,Basic,4,13,30,40,40,110,,,,,-8,72,400
+Mace,1,Southern,Light Southern Mace,2,Knock Out,Special,4,25,30,40,40,110,,,,,-8,72,400
+Mace,1,Human,Morning Star,2,Bash,Basic,4,13,30,45,40,100,,,,,-8,72,650
+Mace,1,Human,Morning Star,2,Knock Out,Special,4,25,30,45,40,100,,,,,-8,72,650
+Mace,1,Southern,Heavy Southern Mace,3,Bash,Basic,4,13,35,50,40,120,,,,,-10,80,2000
+Mace,1,Southern,Heavy Southern Mace,3,Knock Out,Special,4,25,35,50,40,120,,,,,-10,80,2000
+Mace,1,Human,Winged Mace,3,Bash,Basic,4,13,35,55,40,110,,,,,-8,80,2000
+Mace,1,Human,Winged Mace,3,Knock Out,Special,4,25,35,55,40,110,,,,,-8,80,2000
+Mace,1,Goblin,Gnarly Staff,2,Bash,Basic,4,13,25,35,40,70,,,,,-4,56,1000
+Mace,1,Goblin,Gnarly Staff,2,Knock Out,Special,4,25,25,35,40,70,,,,,-4,56,1000
+Mace,1,Orc,Tree Limb,0,Bash,Basic,4,18,25,40,40,75,,,,,-20,44,150
+Mace,1,Orc,Tree Limb,0,Knock Out,Special,4,30,25,25,40,75,,,,,-20,44,150
+Mace,1,Orc,Cudgel,2,Bash,Basic,4,18,30,50,40,90,,,,,-20,68,300
+Mace,1,Orc,Cudgel,2,Knock Out,Special,4,30,30,50,40,90,,,,,-20,68,300
+Mace,1,Human,Lute,0,Bash,Basic,4,13,5,10,40,10,,,,,-4,2,120
+Mace,1,Human,Lute,0,Knock Out,Special,4,25,5,10,40,10,,,,,-4,2,120
+Mace,2,Northern,Two-Handed Spiked Mace,2,Cudgel,Basic,6,15,50,70,60,115,,,,,-14,72,900
+Mace,2,Northern,Two-Handed Spiked Mace,2,Strike Down,Special,6,30,50,70,60,115,,,,,-14,72,900
+Mace,2,Northern,Two-Handed Spiked Mace,2,Split Shield,Special,6,20,50,70,60,115,20,,,,-14,72,900
+Mace,2,Human,Two-Handed Mace,2,Cudgel,Basic,6,15,50,75,50,115,,,,,-16,80,1100
+Mace,2,Human,Two-Handed Mace,2,Strike Down,Special,6,30,50,75,50,115,,,,,-16,80,1100
+Mace,2,Human,Two-Handed Mace,2,Split Shield,Special,6,20,50,75,50,115,20,,,,-16,80,1100
+Mace,2,Human,Two-Handed Flanged Mace,3,Cudgel,Basic,6,15,75,95,50,125,,,,,-16,120,1900
+Mace,2,Human,Two-Handed Flanged Mace,3,Strike Down,Special,6,30,75,95,50,125,,,,,-16,120,1900
+Mace,2,Human,Two-Handed Flanged Mace,3,Split Shield,Special,6,20,75,95,50,125,26,,,,-16,120,1900
+Mace,2,Southern,Polemace,3,Crumble,Basic,6,15,60,75,40,120,,,5,5,-14,64,1400
+Mace,2,Southern,Polemace,3,Knock Over,Special,6,30,60,75,40,120,,,,5,-14,64,1400
+Mace,2,Human,Goedendag,1,Thrust,Basic,6,15,45,75,25,110,,,20,,-14,64,600
+Mace,2,Human,Goedendag,1,Knock Out,Special,6,30,45,75,25,110,,,,,-14,64,600
+Spear,1,Human,Militia Spear,1,Thrust,Basic,4,10,25,30,25,90,,,20,,-8,48,180
+Spear,1,Human,Militia Spear,1,Spearwall,Special,4,30,25,30,25,90,,,,,-8,48,180
+Spear,1,Ancient,Ancient Spear,1,Thrust,Basic,4,10,20,35,25,100,,,20,,-8,36,150
+Spear,1,Ancient,Ancient Spear,1,Spearwall,Special,4,30,20,35,25,100,,,,,-8,36,150
+Spear,1,Goblin,Goblin Skewer,1,Thrust,Basic,4,10,25,35,25,70,,,20,,-3,36,300
+Spear,1,Goblin,Goblin Skewer,1,Spearwall,Special,4,30,25,35,25,70,,,,,-3,36,300
+Spear,1,Human,Boar Spear,2,Thrust,Basic,4,10,30,35,25,95,,,20,,-8,64,750
+Spear,1,Human,Boar Spear,2,Spearwall,Special,4,30,30,35,25,95,,,,,-8,64,750
+Spear,1,Southern,Fire Lance,2,Thrust,Special,4,10,30,35,25,110,,,20,,-12,48,750
+Spear,1,Southern,Fire Lance,2,Ignite,Basic,4,5,30,35,25,110,,,,,-12,48,750
+Spear,1,Human,Fighting Spear,3,Thrust,Basic,4,10,35,40,25,100,,,20,,-10,72,2250
+Spear,1,Human,Fighting Spear,3,Spearwall,Special,4,30,35,40,25,100,,,,,-10,72,2250
+Spear,2,Northern,Warfork,1,Prong,Basic,6,15,40,60,25,100,,,10,5,-14,50,400
+Spear,2,Northern,Warfork,1,Spearwall,Special,6,35,40,60,25,100,,,,5,-14,50,400
+Spear,2,Human,Spetum,2,Prong,Basic,6,15,55,75,25,100,,,10,5,-14,60,750
+Spear,2,Human,Spetum,2,Spearwall,Special,6,35,55,75,25,100,,,,5,-14,60,750
+Axe,1,Human,Hatchet,1,Chop,Basic,4,13,25,40,30,110,8,,,,-6,52,210
+Axe,1,Human,Hatchet,1,Split Shield,Special,4,15,25,40,30,110,8,,,,-6,52,210
+Axe,1,Northern,Crude Axe,2,Chop,Basic,4,13,30,40,40,120,12,,,,-12,82,800
+Axe,1,Northern,Crude Axe,2,Split Shield,Special,4,15,30,40,40,120,12,,,,-12,82,800
+Axe,1,Human,Handaxe,2,Chop,Basic,4,13,30,45,30,120,12,,,,-10,68,900
+Axe,1,Human,Handaxe,2,Split Shield,Special,4,15,30,45,30,120,12,,,,-10,68,900
+Axe,1,Human,Fighting Axe,3,Chop,Basic,4,13,35,55,30,130,16,,,,-12,80,2800
+Axe,1,Human,Fighting Axe,3,Split Shield,Special,4,15,35,55,30,130,16,,,,-12,80,2800
+Axe,1,Orc,Head Splitter,3,Chop,Basic,4,18,35,65,30,130,16,,,,-22,64,1100
+Axe,1,Orc,Head Splitter,3,Split Shield,Special,4,20,35,65,30,130,16,,,,-22,64,1100
+Axe,1,Northern,Axehammer,2,Split Shield,Special,4,15,20,30,60,200,14,,,,-10,96,800
+Axe,2,Human,Woodcutter's Axe,1,Split Man,Basic,6,15,35,70,40,125,,,,,-14,48,400
+Axe,2,Human,Woodcutter's Axe,1,Round Swing,Special,6,35,35,70,40,125,,,,,-14,48,400
+Axe,2,Human,Woodcutter's Axe,1,Split Shield,Special,6,20,35,70,40,125,30,,,,-14,48,400
+Axe,2,Human,Longaxe,2,Strike,Basic,6,15,70,95,30,110,,,5,5,-14,72,1300
+Axe,2,Human,Longaxe,2,Split Shield,Special,6,20,70,95,30,110,24,,,5,-14,72,1300
+Axe,2,Northern,Heavy Rusty Axe,3,Split Man,Basic,6,15,75,90,50,150,,,,,-16,96,2000
+Axe,2,Northern,Heavy Rusty Axe,3,Round Swing,Special,6,35,75,90,50,150,,,,,-16,96,2000
+Axe,2,Northern,Heavy Rusty Axe,3,Split Shield,Special,6,20,75,90,50,150,36,,,,-16,96,2000
+Axe,2,Northern,Bardiche,3,Split,Special,6,30,75,95,40,130,,,,,-16,64,2200
+Axe,2,Northern,Bardiche,3,Split Man,Basic,6,15,75,95,40,130,,,,,-16,64,2200
+Axe,2,Northern,Bardiche,3,Split Shield,Special,6,20,75,95,40,130,24,,,,-16,64,2200
+Axe,2,Human,Greataxe,3,Split Man,Basic,6,15,80,100,40,150,,,,,-16,80,2400
+Axe,2,Human,Greataxe,3,Round Swing,Special,6,35,80,100,40,150,,,,,-16,80,2400
+Axe,2,Human,Greataxe,3,Split Shield,Special,6,20,80,100,40,150,36,,,,-16,80,2400
+Cleaver,1,Human,Butcher's Cleaver,1,Cleave,Basic,4,12,25,35,25,80,,,,,-6,32,60
+Cleaver,1,Human,Butcher's Cleaver,1,Decapitate,Special,4,20,25,35,25,80,,,,,-6,32,60
+Cleaver,1,Human,Scramasax,2,Cleave,Basic,4,12,30,45,25,80,,,,,-6,40,350
+Cleaver,1,Human,Scramasax,2,Decapitate,Special,4,20,30,45,25,80,,,,,-6,40,350
+Cleaver,1,Human,Military Cleaver,3,Cleave,Basic,4,12,40,60,25,90,,,,,-10,64,1100
+Cleaver,1,Human,Military Cleaver,3,Decapitate,Special,4,20,40,60,25,90,,,,,-10,64,1100
+Cleaver,1,Ancient,Khopesh,3,Cleave,Basic,4,12,35,55,25,120,,,,,-10,42,600
+Cleaver,1,Ancient,Khopesh,3,Decapitate,Special,4,20,35,55,25,120,,,,,-10,42,600
+Cleaver,1,Orc,Head Chopper,3,Cleave,Basic,4,17,40,70,25,110,,,,,-12,56,1000
+Cleaver,1,Orc,Head Chopper,3,Decapitate,Special,4,25,40,70,25,110,,,,,-12,56,1000
+Cleaver,1,Human,Battle Whip,3,Whip,Basic,4,15,15,30,10,25,,,,,-6,40,400
+Cleaver,1,Human,Battle Whip,3,Disarm,Special,5,25,15,30,10,25,,,,,-6,40,400
+Cleaver,1,Northern,Thorned Whip,3,Whip,Basic,4,15,20,35,10,25,,,,,-6,40,400
+Cleaver,1,Northern,Thorned Whip,3,Disarm,Special,5,25,20,35,10,25,,,,,-6,40,400
+Cleaver,2,Southern,Two-Handed Saif,3,Cleave,Basic,6,15,50,70,25,90,,,,,-10,54,1800
+Cleaver,2,Southern,Two-Handed Saif,3,Decapitate,Special,6,30,50,70,25,90,,,,,-10,54,1800
+Cleaver,2,Northern,Rusty Warblade,3,Cleave,Basic,6,15,60,80,35,110,,,,,-18,52,1600
+Cleaver,2,Northern,Rusty Warblade,3,Decapitate,Special,6,30,60,80,35,110,,,,,-18,52,1600
+Cleaver,2,Northern,Rusty Warblade,3,Split Shield,Special,6,20,60,80,35,110,16,,,,-18,52,1600
+Cleaver,2,Ancient,Crypt Cleaver,3,Cleave,Basic,6,15,60,80,25,120,,,,,-16,48,2000
+Cleaver,2,Ancient,Crypt Cleaver,3,Decapitate,Special,6,30,60,80,25,120,,,,,-16,48,2000
+Cleaver,2,Ancient,Crypt Cleaver,3,Split Shield,Special,6,20,60,80,25,120,16,,,,-16,48,2000
+Cleaver,2,Southern,Two-Handed Scimitar,3,Cleave,Basic,6,15,65,85,25,110,,,,,-14,64,2400
+Cleaver,2,Southern,Two-Handed Scimitar,3,Decapitate,Special,6,30,65,85,25,110,,,,,-14,64,2400
+Cleaver,2,Southern,Two-Handed Scimitar,3,Split Shield,Special,6,20,65,85,25,110,16,,,,-14,64,2400
+Flail,1,Human,Wooden Flail,1,Flail,Basic,4,13,10,25,30,70,,,,10,-6,32,60
+Flail,1,Human,Wooden Flail,1,Lash,Special,4,25,10,25,30,70,,,,75,-6,32,60
+Flail,1,Human,Reinforced Wooden Flail,2,Flail,Basic,4,13,20,40,30,95,,,,10,-8,48,300
+Flail,1,Human,Reinforced Wooden Flail,2,Lash,Special,4,25,20,40,30,95,,,,75,-8,48,300
+Flail,1,Human,Flail,3,Flail,Basic,4,13,25,55,30,100,,,,10,-8,72,1300
+Flail,1,Human,Flail,3,Lash,Special,4,25,25,55,30,100,,,,75,-8,72,1300
+Flail,1,Human,Three-Headed Flail,3,Cascade,Basic,4,13,30,75,30,100,,,,10,-10,60,1800
+Flail,1,Human,Three-Headed Flail,3,Hail,Special,4,25,30,75iimp,30,100,,,,75,-10,60,1800
+Flail,2,Human,Two-Handed Wooden Flail,2,Pound,Basic,6,15,35,70,40,110,,,,15,-14,48,400
+Flail,2,Human,Two-Handed Wooden Flail,2,Thresh,Special,6,35,35,70,30,100,,,,15,-14,48,400
+Flail,2,Human,Two-Handed Flail,3,Pound,Basic,6,15,45,85,50,120,,,,15,-16,72,2000
+Flail,2,Human,Two-Handed Flail,3,Thresh,Special,6,35,45,85,40,110,,,,15,-16,72,2000
+Flail,2,Orc,Berserk Chain,3,Pound,Basic,6,20,50,100,50,135,,,,15,-30,64,250
+Flail,2,Orc,Berserk Chain,3,Thresh,Special,6,40,50,100,40,125,,,,15,-30,64,250
+Hammer,1,Human,Pickaxe,1,Batter,Basic,4,14,15,30,50,150,,,,,-6,56,120
+Hammer,1,Human,Pickaxe,1,Destroy Armor,Special,4,25,15,30,50,225,,,,,-6,56,120
+Hammer,1,Northern,Axehammer,2,Batter,Basic,4,14,20,30,60,200,14,,,,-10,96,800
+Hammer,1,Human,Military Pick,2,Batter,Basic,4,14,20,35,50,200,,,,,-6,80,900
+Hammer,1,Human,Military Pick,2,Destroy Armor,Special,4,25,20,35,50,300,,,,,-6,80,900
+Hammer,1,Human,Warhammer,3,Batter,Basic,4,14,30,40,50,225,,,,,-8,100,2300
+Hammer,1,Human,Warhammer,3,Destroy Armor,Special,4,25,30,40,50,338,,,,,-8,100,2300
+Hammer,2,Human,Two-Handed Mallet,1,Smite,Basic,6,15,40,70,50,150,,,,,-14,50,500
+Hammer,2,Human,Two-Handed Mallet,1,Shatter,Special,6,30,40,70,50,150,,,,,-14,50,500
+Hammer,2,Human,Two-Handed Mallet,1,Split Shield,Special,6,20,40,70,50,150,20,,,,-14,50,500
+Hammer,2,Northern,Two-Handed Skull Hammer,2,Smite,Basic,6,15,45,65,60,180,,,,,-16,120,1300
+Hammer,2,Northern,Two-Handed Skull Hammer,2,Shatter,Special,6,30,45,65,60,180,,,,,-16,120,1300
+Hammer,2,Northern,Two-Handed Skull Hammer,2,Split Shield,Special,6,20,45,65,60,180,26,,,,-16,120,1300
+Hammer,2,Human,Two-Handed Hammer,3,Smite,Basic,6,15,60,90,50,200,,,,,-18,120,2000
+Hammer,2,Human,Two-Handed Hammer,3,Shatter,Special,6,30,60,90,50,200,,,,,-18,120,2000
+Hammer,2,Human,Two-Handed Hammer,3,Split Shield,Special,6,20,60,90,50,200,26,,,,-18,120,2000
+Hammer,2,Human,Polehammer,3,Batter,Basic,6,15,50,75,50,185,,,5,5,-14,100,1500
+Hammer,2,Human,Polehammer,3,Destroy Armor,Special,6,35,50,75,50,278,,,5,5,-14,100,1500
+Polearm,2,Human,Banner,2,Strike,Basic,6,15,50,70,30,100,,,,,-15,64,1500
+Polearm,2,Ancient,Ancient Bladed Pike,2,Impale,Basic,6,15,55,80,30,125,,,10,5,-14,30,600
+Polearm,2,Ancient,Ancient Bladed Pike,2,Repel,Special,6,25,55,80,30,125,,,10,5,-14,30,600
+Polearm,2,Ancient,Warscythe,2,Strike,Basic,6,15,55,80,30,105,,,5,,-16,36,700
+Polearm,2,Ancient,Warscythe,2,Reap,Special,6,30,55,80,30,105,,,,,-16,36,700
+Polearm,2,Goblin,Jagged Pike,2,Rupture,Basic,5,15,50,70,25,90,,,5,,-10,42,900
+Polearm,2,Goblin,Jagged Pike,2,Repel,Special,6,25,50,70,25,90,,,10,,-10,42,900
+Polearm,2,Human,Pike,2,Impale,Basic,6,15,60,80,30,100,,,10,5,-14,64,900
+Polearm,2,Human,Pike,2,Repel,Special,6,25,60,80,30,100,,,10,5,-14,64,900
+Polearm,2,Southern,Swordlance,3,Strike,Basic,6,15,60,80,30,90,,,5,,-14,52,1300
+Polearm,2,Southern,Swordlance,3,Reap,Special,6,30,60,80,30,90,,,,,-14,52,1300
+Polearm,2,Human,Billhook,3,Strike,Basic,6,15,55,85,30,140,,,5,5,-14,72,1400
+Polearm,2,Human,Billhook,3,Hook,Special,6,25,55,85,30,140,,,10,5,-14,72,1400
+Bow,2,Human,Wonky Bow,0,Quick Shot,Basic,4,15,30,50,35,50,,7,,,-2,48,100
+Bow,2,Human,Wonky Bow,0,Aimed Shot,Special,7,20,30,50,40,50,,7,,,-2,48,100
+Bow,2,Goblin,Boondock Bow,1,Quick Shot,Basic,4,15,25,40,35,55,,6,,,-2,52,250
+Bow,2,Goblin,Boondock Bow,1,Aimed Shot,Special,7,20,25,40,40,55,,6,,,-2,52,250
+Bow,2,Human,Short Bow,1,Quick Shot,Basic,4,15,30,50,35,50,,7,,,-2,60,200
+Bow,2,Human,Short Bow,1,Aimed Shot,Special,7,20,30,50,40,50,,7,,,-2,60,200
+Bow,2,Goblin,Reinforced Boondock Bow,2,Quick Shot,Basic,4,15,30,50,35,60,,7,,,-4,62,500
+Bow,2,Goblin,Reinforced Boondock Bow,2,Aimed Shot,Special,7,20,30,50,40,60,,7,,,-4,62,500
+Bow,2,Southern,Composite Bow,2,Quick Shot,Basic,4,15,40,55,35,70,,6,,,-6,80,400
+Bow,2,Southern,Composite Bow,2,Aimed Shot,Special,7,20,40,55,40,70,,6,,,-6,80,400
+Bow,2,Human,Hunting Bow,2,Quick Shot,Basic,4,15,40,60,35,55,,7,,,-4,80,600
+Bow,2,Human,Hunting Bow,2,Aimed Shot,Special,7,20,40,60,40,55,,7,,,-4,80,600
+Bow,2,Human,War Bow,3,Quick Shot,Basic,4,15,50,70,35,60,,7,,,-6,100,2900
+Bow,2,Human,War Bow,3,Aimed Shot,Special,7,20,50,70,40,60,,7,,,-6,100,2900
+Crossbow,2,Human,Light Crossbow,1,Shoot Bolt,Basic,3,0,30,50,50,60,,6,15,,-6,40,300
+Crossbow,2,Human,Light Crossbow,1,Reload,Special,7,15,30,50,50,60,,6,15,,-6,40,300
+Crossbow,2,Human,Crossbow,2,Shoot Bolt,Basic,3,0,40,60,50,70,,6,15,,-10,48,750
+Crossbow,2,Human,Crossbow,2,Reload,Special,7,15,40,60,50,70,,6,15,,-10,48,750
+Crossbow,2,Human,Heavy Crossbow,3,Shoot Bolt,Basic,3,0,50,70,50,75,,6,15,,-12,64,3200
+Crossbow,2,Human,Heavy Crossbow,3,Reload,Special,9,15,50,70,50,75,,6,15,,-12,64,3200
+Crossbow,2,Goblin,Spiked Impaler,3,Shoot Bolt,Basic,3,0,50,70,50,75,,6,15,,-10,72,2000
+Crossbow,2,Goblin,Spiked Impaler,3,Reload,Special,9,15,50,70,50,75,,6,15,,-10,72,2000
+Firearm,2,Southern,Handgonne,3,Fire,Basic,3,5,35,75,25,90,,3,10,,-14,60,3000
+Firearm,2,Southern,Handgonne,3,Reload,Special,9,15,35,75,25,90,,3,10,,-14,60,3000
+Sling,2,Human,Sling,0,Sling Stone,Basic,4,15,15,25,15,40,,6,,,-2,40,50
+Sling,2,Southern,Nomad Sling,1,Sling Stone,Basic,4,15,25,35,20,50,,6,,,-2,40,150
+Throwing,1,Human,Bundle of Javelins,2,Throw,Basic,4,15,30,45,45,75,,4,,,-2,,200
+Throwing,1,Northern,Bundle of Heavy Javelins,3,Throw,Basic,4,15,35,50,45,80,,4,,,-4,,300
+Throwing,1,Human,Bundle of Throwing Axes,2,Throw,Basic,4,15,25,40,25,110,,4,,,-2,,200
+Throwing,1,Northern,Bundle of Heavy Throwing Axes,3,Throw,Basic,4,15,30,50,25,115,,4,,,-4,,300
+Throwing,1,Goblin,Bundle of Spiked Bolas,2,Throw,Basic,4,15,20,35,40,70,,4,,,-2,,200

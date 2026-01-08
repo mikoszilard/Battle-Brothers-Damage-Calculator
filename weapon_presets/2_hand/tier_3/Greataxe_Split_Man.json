@@ -1,0 +1,26 @@
+{
+  "Mind": {
+    "value": 80
+  },
+  "Maxd": {
+    "value": 100
+  },
+  "Ignore": {
+    "value": 40
+  },
+  "ArmorMod": {
+    "value": 150
+  },
+  "action_points": {
+    "value": 6
+  },
+  "fatigue_cost": {
+    "value": 15
+  },
+  "mastery_fatigue_cost": {
+    "value": 12
+  },
+  "SplitMan": {
+    "value": 1
+  }
+}

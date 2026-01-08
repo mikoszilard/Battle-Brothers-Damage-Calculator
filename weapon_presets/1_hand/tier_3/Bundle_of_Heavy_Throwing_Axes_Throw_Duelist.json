@@ -1,0 +1,32 @@
+{
+  "Mind": {
+    "value": 30
+  },
+  "Maxd": {
+    "value": 50
+  },
+  "Ignore": {
+    "value": 25
+  },
+  "ArmorMod": {
+    "value": 115
+  },
+  "action_points": {
+    "value": 4
+  },
+  "fatigue_cost": {
+    "value": 15
+  },
+  "mastery_fatigue_cost": {
+    "value": 12
+  },
+  "R2Throw": {
+    "value": 1
+  },
+  "DoubleGrip": {
+    "value": 1
+  },
+  "Duelist": {
+    "value": 1
+  }
+}

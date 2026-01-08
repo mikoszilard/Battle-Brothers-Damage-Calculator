@@ -1,0 +1,23 @@
+{
+  "Def_HP": {
+    "value": 80
+  },
+  "Def_Helmet": {
+    "value": 30
+  },
+  "Def_Armor": {
+    "value": 115
+  },
+  "Def_Resolve": {
+    "value": 70
+  },
+  "Fatigue": {
+    "value": -12
+  },
+  "Nimble": {
+    "value": 1
+  },
+  "SteelBrow": {
+    "value": 1
+  }
+}

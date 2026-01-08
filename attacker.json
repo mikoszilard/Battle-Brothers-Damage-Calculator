@@ -1,0 +1,48 @@
+{
+  "Attacker Stats": {
+    "Mind": {
+      "value": 55,
+      "comment": "Mind = 55"
+    },
+    "Maxd": {
+      "value": 80,
+      "comment": "Maxd = 80"
+    },
+    "Headchance": {
+      "value": 30,
+      "comment": "Headchance = 30"
+    },
+    "Ignore": {
+      "value": 30,
+      "comment": "Ignore = 30"
+    },
+    "ArmorMod": {
+      "value": 125,
+      "comment": "ArmorMod = 125"
+    }
+  },
+  "ATTACKER FLAGS": {
+    "__AvailableFlags": {
+      "value": "",
+      "comment": "DoubleGrip, TwoHander20, FlailLash, Flail3Head, Flail2HPound, FlailMastery, Hammer10, DestroyArmor, DestroyArmorMastery, DestroyArmorTwice, AoE2HHammer, Axe1H, SplitMan, AoE2HAxe, CleaverBleed, CleaverMastery, Decapitate, SmartDecap50, SmartDecap33, Shamshir, ShamshirMastery, Sword2HSplit, Puncture, Deathblow, Spearwall, AimedShot, XbowMastery, R2Throw, R3Throw, Scatter, CripplingStrikes, Executioner, HeadHunter, Duelist, KillingFrenzy, Fearsome, Atk_Resolve, Brute, Drunkard, Huge, Tiny, Juggler, KillerOnTheRun, BrokenArm, SplitShoulder, CutArmSinew, InjuredShoulder, Dazed, Distracted, Mushrooms"
+    }
+  },
+  "RACE FLAGS (ATTACKER)": {
+    "__AvailableFlags": {
+      "value": "",
+      "comment": "Young, Berserker, BerserkerDay190, Warrior, WarriorDay200, Warlord, WarlordDay200, Conqueror, FallenBetrayer, FallenHeroDay100, ArmoredZombieDay100, BarbKing, HedgeKnight, BrigandLeader, Ambusher, Skirmisher, Overseer, Wolfrider, MasterArcher, FrenziedDirewolf, UnholdDay90, LindwurmDay170"
+    }
+  },
+  "Attacker Preset": {
+    "AttackerPresetFile": {
+      "value": "",
+      "comment": "Path to attacker preset file (e.g., 'attacker_presets/APreAncientSword.json')"
+    }
+  },
+  "Weapon Preset": {
+    "WeaponPresetFile": {
+      "value": "",
+      "comment": "Path to weapon preset file (e.g., 'weapon_presets/RondelDagger_Puncture.json')"
+    }
+  }
+}

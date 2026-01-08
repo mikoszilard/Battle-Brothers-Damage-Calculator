@@ -1,0 +1,29 @@
+{
+  "Mind": {
+    "value": 50
+  },
+  "Maxd": {
+    "value": 70
+  },
+  "Headchance": {
+    "value": 25
+  },
+  "Ignore": {
+    "value": 35
+  },
+  "ArmorMod": {
+    "value": 60
+  },
+  "CripplingStrikes": {
+    "value": 1
+  },
+  "Executioner": {
+    "value": 1
+  },
+  "MasterArcher": {
+    "value": 1
+  },
+  "HeadHunter": {
+    "value": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "Mind": {
+    "value": 70
+  },
+  "Maxd": {
+    "value": 100
+  },
+  "Headchance": {
+    "value": 25
+  },
+  "Ignore": {
+    "value": 50
+  },
+  "ArmorMod": {
+    "value": 80
+  },
+  "CripplingStrikes": {
+    "value": 1
+  }
+}

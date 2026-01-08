@@ -1,0 +1,26 @@
+{
+  "Mind": {
+    "value": 75
+  },
+  "Maxd": {
+    "value": 90
+  },
+  "Headchance": {
+    "value": 25
+  },
+  "Ignore": {
+    "value": 50
+  },
+  "ArmorMod": {
+    "value": 150
+  },
+  "CripplingStrikes": {
+    "value": 1
+  },
+  "Executioner": {
+    "value": 1
+  },
+  "SplitMan": {
+    "value": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "Def_HP": {
+    "value": 75
+  },
+  "Def_Helmet": {
+    "value": 140
+  },
+  "Def_Armor": {
+    "value": 115
+  },
+  "Def_Resolve": {
+    "value": 55
+  }
+}

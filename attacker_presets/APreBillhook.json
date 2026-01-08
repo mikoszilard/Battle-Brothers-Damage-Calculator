@@ -1,0 +1,17 @@
+{
+  "Mind": {
+    "value": 55
+  },
+  "Maxd": {
+    "value": 85
+  },
+  "Headchance": {
+    "value": 30
+  },
+  "Ignore": {
+    "value": 30
+  },
+  "ArmorMod": {
+    "value": 140
+  }
+}
